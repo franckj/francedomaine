@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T23:59Z",
+  "checked": "2026-12-02T03:33Z",
   "domains": [
     {
       "domain": "aurae.fr",
@@ -152,16 +152,8 @@
       "in_catalog": true,
       "status": "disponible",
       "expect_redirect": true,
-      "expires": "2027-11-25",
-      "registered": "2025-11-25",
-      "registrar": "Dynadot Inc",
-      "holder": "DEUP Privacy Service",
-      "holder_is_franck": null,
-      "rdap_status": [
-        "client transfer prohibited"
-      ],
-      "deleted": null,
-      "days_left": 358,
+      "rdap_error": "fetch failed",
+      "days_left": null,
       "redirect": "no",
       "hops": [
         "301 http://francemed.fr/",
@@ -591,7 +583,8 @@
       "redirect": "no",
       "hops": [
         "301 http://neovita.fr/",
-        "500 https://neovita.fr/"
+        "307 https://neovita.fr/",
+        "200 https://neovita.fr/en-gb"
       ],
       "alerts": [
         "ne redirige pas vers /r/"
@@ -615,7 +608,8 @@
       "redirect": "no",
       "hops": [
         "301 http://coachup.fr/",
-        "500 https://coachup.fr/"
+        "307 https://coachup.fr/",
+        "200 https://coachup.fr/en-gb"
       ],
       "alerts": [
         "ne redirige pas vers /r/"
@@ -2149,7 +2143,7 @@
       "hops": [
         "301 http://pulsecare.fr/",
         "307 https://pulsecare.fr/",
-        "error fetch failed"
+        "200 https://pulsecare.fr/en-gb"
       ],
       "alerts": [
         "ne redirige pas vers /r/"
@@ -2485,16 +2479,8 @@
       "in_catalog": true,
       "status": "disponible",
       "expect_redirect": true,
-      "expires": "2027-02-07",
-      "registered": "2026-02-07",
-      "registrar": "Dynadot Inc",
-      "holder": "DEUP Privacy Service",
-      "holder_is_franck": null,
-      "rdap_status": [
-        "client transfer prohibited"
-      ],
-      "deleted": null,
-      "days_left": 67,
+      "rdap_error": "fetch failed",
+      "days_left": null,
       "redirect": "no",
       "hops": [
         "301 http://brandlink.fr/",
@@ -2707,8 +2693,16 @@
       "in_catalog": true,
       "status": "disponible",
       "expect_redirect": true,
-      "rdap_error": "fetch failed",
-      "days_left": null,
+      "expires": "2027-01-30",
+      "registered": "2026-01-30",
+      "registrar": "Dynadot Inc",
+      "holder": "DEUP Privacy Service",
+      "holder_is_franck": null,
+      "rdap_status": [
+        "client transfer prohibited"
+      ],
+      "deleted": null,
+      "days_left": 59,
       "redirect": "no",
       "hops": [
         "301 http://iceburg.fr/",
@@ -3149,16 +3143,8 @@
       "in_catalog": true,
       "status": "disponible",
       "expect_redirect": true,
-      "expires": "2027-02-04",
-      "registered": "2026-02-04",
-      "registrar": "Dynadot Inc",
-      "holder": "DEUP Privacy Service",
-      "holder_is_franck": null,
-      "rdap_status": [
-        "client transfer prohibited"
-      ],
-      "deleted": null,
-      "days_left": 64,
+      "rdap_error": "fetch failed",
+      "days_left": null,
       "redirect": "no",
       "hops": [
         "301 http://lovehotelparis.fr/",
@@ -3222,16 +3208,8 @@
       "in_catalog": true,
       "status": "disponible",
       "expect_redirect": true,
-      "expires": "2027-02-07",
-      "registered": "2026-02-07",
-      "registrar": "Dynadot Inc",
-      "holder": "DEUP Privacy Service",
-      "holder_is_franck": null,
-      "rdap_status": [
-        "client transfer prohibited"
-      ],
-      "deleted": null,
-      "days_left": 67,
+      "rdap_error": "fetch failed",
+      "days_left": null,
       "redirect": "no",
       "hops": [
         "301 http://secretsociety.fr/",
