@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T16:06Z",
+  "checked": "2026-12-17T11:46Z",
   "domains": [
     {
       "domain": "aurae.fr",
@@ -353,26 +353,22 @@
       "in_catalog": false,
       "status": "masque",
       "expect_redirect": true,
-      "expires": "2026-11-20",
-      "registered": "2025-11-20",
-      "registrar": "Dynadot Inc",
-      "holder": "DEUP Privacy Service",
+      "expires": "2027-12-17",
+      "registered": "2026-12-17",
+      "registrar": "Hosting Concepts B.V. d/b/a Openprovider",
+      "holder": "Ano Nymous",
       "holder_is_franck": null,
       "rdap_status": [
         "client transfer prohibited",
-        "pending delete",
-        "redemption period"
+        "add period"
       ],
-      "deleted": "2026-11-17",
-      "unsellable": "pending delete, redemption period",
-      "days_left": -27,
+      "deleted": null,
+      "days_left": 365,
       "redirect": "no",
       "hops": [
         "error fetch failed"
       ],
       "alerts": [
-        "INVENDABLE (pending delete, redemption period)",
-        "expire dans -27 j",
         "ne redirige pas vers /r/"
       ]
     },
@@ -406,25 +402,16 @@
       "in_catalog": false,
       "status": "masque",
       "expect_redirect": true,
-      "expires": "2026-11-20",
-      "registered": "2025-11-20",
-      "registrar": "Dynadot Inc",
-      "holder": "DEUP Privacy Service",
-      "holder_is_franck": null,
-      "rdap_status": [
-        "client transfer prohibited",
-        "pending delete"
-      ],
-      "deleted": "2026-12-16",
-      "unsellable": "pending delete",
-      "days_left": -27,
+      "rdap_error": "not registered (RDAP 404)",
+      "unregistered": true,
+      "unsellable": "not registered",
+      "days_left": null,
       "redirect": "no",
       "hops": [
         "error fetch failed"
       ],
       "alerts": [
-        "INVENDABLE (pending delete)",
-        "expire dans -27 j",
+        "INVENDABLE (not registered)",
         "ne redirige pas vers /r/"
       ]
     },
@@ -1496,16 +1483,8 @@
       "in_catalog": true,
       "status": "disponible",
       "expect_redirect": true,
-      "expires": "2027-01-18",
-      "registered": "2026-01-18",
-      "registrar": "Dynadot Inc",
-      "holder": "DEUP Privacy Service",
-      "holder_is_franck": null,
-      "rdap_status": [
-        "client transfer prohibited"
-      ],
-      "deleted": null,
-      "days_left": 32,
+      "rdap_error": "fetch failed",
+      "days_left": null,
       "redirect": "no",
       "hops": [
         "301 http://apura.fr/",
@@ -1513,7 +1492,6 @@
         "200 https://apura.fr/en-gb"
       ],
       "alerts": [
-        "expire dans 32 j",
         "ne redirige pas vers /r/"
       ]
     },
