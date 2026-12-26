@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T12:22Z",
+  "checked": "2026-12-26T11:46Z",
   "domains": [
     {
       "domain": "aurae.fr",
@@ -217,8 +217,7 @@
       "holder_is_franck": false,
       "rdap_status": [
         "client transfer prohibited",
-        "client delete prohibited",
-        "transfer period"
+        "client delete prohibited"
       ],
       "deleted": null,
       "unsellable": "registrant is Grégory Gibert",
@@ -227,7 +226,7 @@
       "hops": [
         "302 http://occultation.fr/",
         "302 https://sedoparking.com/occultation.fr",
-        "200 https://sedo.com/search/details/?partnerid=324561&language=us&domain=occultation.fr&origin=sales_lander_15&utm_medium=Parking&utm_campaign=offerpage"
+        "200 https://sedo.com/search/details/?partnerid=324561&language=e&domain=occultation.fr&origin=sales_lander_15&utm_medium=Parking&utm_campaign=offerpage"
       ],
       "alerts": [
         "INVENDABLE (registrant is Grégory Gibert)",
@@ -556,26 +555,13 @@
       "in_catalog": false,
       "status": "masque",
       "expect_redirect": true,
-      "expires": "2026-11-29",
-      "registered": "2025-11-29",
-      "registrar": "Dynadot Inc",
-      "holder": "DEUP Privacy Service",
-      "holder_is_franck": null,
-      "rdap_status": [
-        "client transfer prohibited",
-        "pending delete",
-        "redemption period"
-      ],
-      "deleted": "2026-11-25",
-      "unsellable": "pending delete, redemption period",
-      "days_left": -27,
+      "rdap_error": "fetch failed",
+      "days_left": null,
       "redirect": "no",
       "hops": [
         "error fetch failed"
       ],
       "alerts": [
-        "INVENDABLE (pending delete, redemption period)",
-        "expire dans -27 j",
         "ne redirige pas vers /r/"
       ]
     },
@@ -1649,7 +1635,7 @@
       "in_catalog": true,
       "status": "disponible",
       "expect_redirect": true,
-      "expires": "2026-12-25",
+      "expires": "2027-12-25",
       "registered": "2024-12-25",
       "registrar": "Dynadot Inc",
       "holder": null,
@@ -1658,14 +1644,13 @@
         "client transfer prohibited"
       ],
       "deleted": null,
-      "days_left": -1,
+      "days_left": 364,
       "redirect": "no",
       "hops": [
         "302 http://neocycles.com/",
-        "403 https://www.atom.com/name/NeoCycles"
+        "200 https://www.nameclub.com/marketplace?domain=neocycles.com&utm_medium=redirect&utm_campaign=domain_forwarding&utm_source=neocycles.com"
       ],
       "alerts": [
-        "expire dans -1 j",
         "ne redirige pas vers /r/"
       ]
     },
