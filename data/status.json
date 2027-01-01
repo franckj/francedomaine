@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T13:47Z",
+  "checked": "2027-01-01T15:22Z",
   "domains": [
     {
       "domain": "aurae.fr",
@@ -226,7 +226,7 @@
       "hops": [
         "302 http://occultation.fr/",
         "302 https://sedoparking.com/occultation.fr",
-        "200 https://sedo.com/search/details/?partnerid=324561&language=e&domain=occultation.fr&origin=sales_lander_15&utm_medium=Parking&utm_campaign=offerpage"
+        "200 https://sedo.com/search/details/?partnerid=324561&language=us&domain=occultation.fr&origin=sales_lander_15&utm_medium=Parking&utm_campaign=offerpage"
       ],
       "alerts": [
         "INVENDABLE (registrant is Grégory Gibert)",
@@ -2149,16 +2149,8 @@
       "in_catalog": true,
       "status": "disponible",
       "expect_redirect": true,
-      "expires": "2027-01-24",
-      "registered": "2026-01-24",
-      "registrar": "Dynadot Inc",
-      "holder": "DEUP Privacy Service",
-      "holder_is_franck": null,
-      "rdap_status": [
-        "client transfer prohibited"
-      ],
-      "deleted": null,
-      "days_left": 22,
+      "rdap_error": "fetch failed",
+      "days_left": null,
       "redirect": "no",
       "hops": [
         "301 http://cookingbox.fr/",
@@ -2166,7 +2158,6 @@
         "200 https://cookingbox.fr/en-gb"
       ],
       "alerts": [
-        "expire dans 22 j",
         "ne redirige pas vers /r/"
       ]
     },
